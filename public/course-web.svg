@@ -1,0 +1,11 @@
+<svg width="400" height="220" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="220" fill="#e0e7ff"/>
+  <rect x="40" y="40" width="320" height="140" rx="10" fill="#312e81"/>
+  <rect x="40" y="40" width="320" height="26" rx="10" fill="#4338ca"/>
+  <circle cx="58" cy="53" r="5" fill="#f87171"/>
+  <circle cx="74" cy="53" r="5" fill="#fbbf24"/>
+  <circle cx="90" cy="53" r="5" fill="#34d399"/>
+  <text x="60" y="110" font-family="monospace" font-size="16" fill="#a5b4fc">&lt;div class="card"&gt;</text>
+  <text x="80" y="135" font-family="monospace" font-size="16" fill="#fbcfe8">HTML + CSS + JS</text>
+  <text x="60" y="160" font-family="monospace" font-size="16" fill="#a5b4fc">&lt;/div&gt;</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="560" height="420" viewBox="0 0 560 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="560" height="420" rx="24" fill="url(#bg)"/>
+  <rect x="60" y="70" width="440" height="260" rx="14" fill="#0f172a"/>
+  <rect x="60" y="70" width="440" height="34" rx="14" fill="#1e293b"/>
+  <circle cx="84" cy="87" r="6" fill="#f87171"/>
+  <circle cx="104" cy="87" r="6" fill="#fbbf24"/>
+  <circle cx="124" cy="87" r="6" fill="#34d399"/>
+  <text x="90" y="150" font-family="monospace" font-size="18" fill="#34d399">&lt;html&gt;</text>
+  <text x="110" y="180" font-family="monospace" font-size="18" fill="#60a5fa">&lt;body&gt;</text>
+  <text x="130" y="210" font-family="monospace" font-size="18" fill="#f472b6">&lt;h1&gt;Hola, mundo&lt;/h1&gt;</text>
+  <text x="110" y="240" font-family="monospace" font-size="18" fill="#60a5fa">&lt;/body&gt;</text>
+  <text x="90" y="270" font-family="monospace" font-size="18" fill="#34d399">&lt;/html&gt;</text>
+  <rect x="140" y="330" width="280" height="18" rx="9" fill="#ffffff" fill-opacity="0.85"/>
+  <rect x="180" y="360" width="200" height="14" rx="7" fill="#ffffff" fill-opacity="0.6"/>
+</svg>
